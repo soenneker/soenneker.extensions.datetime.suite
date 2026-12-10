@@ -51,6 +51,6 @@
         <PackageReference Include="Soenneker.Extensions.DateTime.Hour" Version="11.0.1435" />
         <PackageReference Include="Soenneker.Extensions.DateTime.Month" Version="11.0.1841" />
         <PackageReference Include="Soenneker.Extensions.DateTime.Week" Version="11.0.1707" />
-        <PackageReference Include="Soenneker.Extensions.DateTime.Year" Version="11.0.1414" />
+        <PackageReference Include="Soenneker.Extensions.DateTime.Year" Version="11.0.1416" />
     </ItemGroup>
 </Project>
