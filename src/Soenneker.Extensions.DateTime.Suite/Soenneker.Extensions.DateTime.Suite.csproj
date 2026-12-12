@@ -49,7 +49,7 @@
         <PackageReference Include="Soenneker.Extensions.DateTime.DayOfWeek" Version="11.0.1561" />
         <PackageReference Include="Soenneker.Extensions.DateTime.Quarter" Version="11.0.1425" />
         <PackageReference Include="Soenneker.Extensions.DateTime.Hour" Version="11.0.1439" />
-        <PackageReference Include="Soenneker.Extensions.DateTime.Month" Version="11.0.1843" />
+        <PackageReference Include="Soenneker.Extensions.DateTime.Month" Version="11.0.1845" />
         <PackageReference Include="Soenneker.Extensions.DateTime.Week" Version="11.0.1708" />
         <PackageReference Include="Soenneker.Extensions.DateTime.Year" Version="11.0.1417" />
     </ItemGroup>
