@@ -47,10 +47,10 @@
 
     <ItemGroup>
         <PackageReference Include="Soenneker.Extensions.DateTime.DayOfWeek" Version="11.0.1570" />
-        <PackageReference Include="Soenneker.Extensions.DateTime.Quarter" Version="11.0.1439" />
-        <PackageReference Include="Soenneker.Extensions.DateTime.Hour" Version="11.0.1450" />
+        <PackageReference Include="Soenneker.Extensions.DateTime.Quarter" Version="11.0.1440" />
+        <PackageReference Include="Soenneker.Extensions.DateTime.Hour" Version="11.0.1451" />
         <PackageReference Include="Soenneker.Extensions.DateTime.Month" Version="11.0.1855" />
-        <PackageReference Include="Soenneker.Extensions.DateTime.Week" Version="11.0.1721" />
-        <PackageReference Include="Soenneker.Extensions.DateTime.Year" Version="11.0.1429" />
+        <PackageReference Include="Soenneker.Extensions.DateTime.Week" Version="11.0.1722" />
+        <PackageReference Include="Soenneker.Extensions.DateTime.Year" Version="11.0.1430" />
     </ItemGroup>
 </Project>
